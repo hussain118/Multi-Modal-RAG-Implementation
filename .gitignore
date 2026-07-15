@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated pipeline output (regenerate via the run order in README.md)
+extracted/
+chroma_db/
+results/
